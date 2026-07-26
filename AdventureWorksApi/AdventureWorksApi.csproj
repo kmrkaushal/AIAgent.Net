@@ -11,6 +11,7 @@
   <PackageReference Include="Microsoft.EntityFrameworkCore" Version="9.0.17" />
 <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="9.0.17" />
 <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="9.0.17" />
+<PackageReference Include="ModelContextProtocol.AspNetCore" Version="2.0.0-preview.3" />
 <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
   </ItemGroup>
 
