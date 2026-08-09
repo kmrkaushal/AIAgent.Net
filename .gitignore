@@ -32,3 +32,7 @@
 /DotNetMcpServer/obj
 /OpenAI-Plugin/obj
 /TravelAgent/AIAgent/obj
+/AIAgent.MCPClient/AIAgent.MCPClient/appsettings.json
+/AIAgent.MCPClient/AIAgent.MCPClient/bin/Debug/net8.0
+/AIAgent.MCPClient/AIAgent.MCPClient/obj/Debug/net8.0
+/AIAgent.MCPClient/.vs
