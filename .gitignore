@@ -36,3 +36,7 @@
 /AIAgent.MCPClient/AIAgent.MCPClient/bin/Debug/net8.0
 /AIAgent.MCPClient/AIAgent.MCPClient/obj/Debug/net8.0
 /AIAgent.MCPClient/.vs
+/RAG/RAG/appsettings.json
+/RAG/RAG/bin/Debug/net8.0
+/RAG/RAG/obj
+/RAG/.vs
