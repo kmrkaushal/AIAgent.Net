@@ -40,3 +40,7 @@
 /RAG/RAG/bin/Debug/net8.0
 /RAG/RAG/obj
 /RAG/.vs
+/RAG_LeavePolicy/obj
+/RAG_LeavePolicy/appsettings.json
+/RAG_LeavePolicy/docker-compose.yml
+/RAG_LeavePolicy/.vs
